@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "chartshot": { "type": "http", "url": "https://api.chartshot.dev/mcp" }
+  }
+}

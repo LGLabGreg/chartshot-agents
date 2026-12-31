@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "chartshot",
+  "displayName": "Chartshot",
+  "version": "1.0.0",
+  "description": "Draw chart images from a JSON spec for emails, Slack messages, PDFs, link previews and reports. No account needed.",
+  "author": { "name": "Chartshot", "url": "https://chartshot.dev" },
+  "homepage": "https://chartshot.dev",
+  "repository": "https://github.com/LGLabGreg/chartshot-agents",
+  "license": "MIT",
+  "keywords": ["charts", "email", "slack", "pdf", "og-image"],
+  "icon": "https://chartshot.dev/icon.svg",
+  "documentationUrl": "https://chartshot.dev/docs",
+  "supportUrl": "https://github.com/LGLabGreg/chartshot-agents/issues",
+  "privacyPolicyUrl": "https://chartshot.dev/privacy",
+  "termsOfServiceUrl": "https://chartshot.dev/terms"
+}

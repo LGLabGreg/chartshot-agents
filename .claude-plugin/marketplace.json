@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "chartshot",
+  "description": "The Chartshot plugin: chart images for emails, Slack, PDFs and link previews.",
+  "owner": { "name": "Chartshot", "url": "https://chartshot.dev" },
+  "plugins": [
+    {
+      "name": "chartshot",
+      "source": "./plugins/chartshot",
+      "description": "Draw chart images from a JSON spec. No account needed."
+    }
+  ]
+}
