@@ -33,6 +33,10 @@ If your agent only reads rules, copy one of these into your project:
 
 [What the plugin runs and sends](plugins/chartshot/README.md#what-it-runs-and-sends) is in its README.
 
+## Recipes
+
+[`recipes/`](recipes) has small projects to copy from: an email, a Slack message, a PDF, a link preview, a pull request comment and an agent, each with a chart.
+
 ## Licence
 
 MIT

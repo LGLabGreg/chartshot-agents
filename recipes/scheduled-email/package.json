@@ -1,0 +1,13 @@
+{
+  "name": "chartshot-recipe-scheduled-email",
+  "private": true,
+  "type": "module",
+  "description": "A KPI chart, emailed every Monday.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
