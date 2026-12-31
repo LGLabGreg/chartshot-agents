@@ -1,0 +1,24 @@
+{
+  "name": "chartshot-recipe-og-image",
+  "private": true,
+  "type": "module",
+  "description": "A Next.js page whose link preview is a chart.",
+  "license": "MIT",
+  "scripts": {
+    "start": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}

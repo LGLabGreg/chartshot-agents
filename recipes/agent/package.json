@@ -1,0 +1,16 @@
+{
+  "name": "chartshot-recipe-agent",
+  "private": true,
+  "type": "module",
+  "description": "A model that draws a chart with Chartshot's MCP server.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

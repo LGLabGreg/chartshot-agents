@@ -1,0 +1,13 @@
+{
+  "name": "chartshot-recipe-github-action",
+  "private": true,
+  "type": "module",
+  "description": "A GitHub Action that comments on a pull request with a chart.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

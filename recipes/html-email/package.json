@@ -1,0 +1,13 @@
+{
+  "name": "chartshot-recipe-html-email",
+  "private": true,
+  "type": "module",
+  "description": "An HTML email with a chart in it.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

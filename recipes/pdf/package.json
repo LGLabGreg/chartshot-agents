@@ -1,0 +1,16 @@
+{
+  "name": "chartshot-recipe-pdf",
+  "private": true,
+  "type": "module",
+  "description": "A PDF report with three charts.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pdfkit": "^0.21.0"
+  }
+}
