@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "chartshot",
   "displayName": "Chartshot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Draw chart images from a JSON spec for emails, Slack messages, PDFs, link previews and reports. No account needed.",
   "author": { "name": "Chartshot", "url": "https://chartshot.dev" },
   "homepage": "https://chartshot.dev",

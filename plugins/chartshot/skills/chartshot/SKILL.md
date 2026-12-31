@@ -10,8 +10,8 @@ Chartshot draws a chart image from a JSON spec. It needs no account. For a web p
 ## Steps
 
 1. Pick a type from the table below.
-2. Run `npx -y chartshot@1.1.0 types <type>`. It prints an example spec and every field the type takes.
-3. Write the spec, then run `npx -y chartshot@1.1.0 render spec.json -o chart.png`. Fix any error or warning it prints. Open the image and check that a reader can tell what each number is.
+2. Run `npx -y chartshot@1.2.0 types <type>`. It prints an example spec and every field the type takes.
+3. Write the spec, then run `npx -y chartshot@1.2.0 render spec.json -o chart.png`. Fix any error or warning it prints. Open the image and check that a reader can tell what each number is.
 4. Read the reference for where the chart goes, and copy its example:
    - React Email: `references/react-email.md`
    - HTML email: `references/html-email.md`
@@ -30,10 +30,13 @@ For a README or a report, save the image next to the document and link to the fi
 | A trend over time                 | `line`, or `area` when volume matters          |
 | Categories compared               | `bar`, with `horizontal: true` for long labels |
 | Parts of a total over time        | `bar` or `area` with `stacked: true`           |
+| Shares over time                  | `bar` or `area` with `stacked: "percent"`      |
 | Shares of one total, up to 6      | `donut` or `pie`                               |
 | Two measures with different units | `combo`                                        |
 | One number and its change         | `kpi`                                          |
 | Progress to a goal                | `radial` with `max`                            |
+| How a total changed, step by step | `waterfall`                                    |
+| How many get through each step    | `funnel`                                       |
 | Scores on several measures        | `radar`                                        |
 | How two measures relate           | `scatter`                                      |
 | A trend beside text               | `sparkline`                                    |
@@ -57,7 +60,9 @@ For a README or a report, save the image next to the document and link to the fi
 - `format` on `xAxis` and `yAxis` takes `number`, `compact` (1.2k), `percent` (send 0.124 for 12.4%) or `currency:USD`. For labels such as `2026-11-05`, set the x axis to `date:d MMM`.
 - A `horizontal` bar has its values on `xAxis`, so its format and `label` go there.
 - `"locale": "en-US"` in `options` writes dollars as $ and not US$, because the default is British.
+- `references` draws a goal line, `[{ "y": 50000, "label": "Goal" }]`, or a shaded range, `[{ "x": ["Nov", "Jan"], "label": "Price test" }]`. `annotations` points a note at a value, `[{ "x": "Jan", "label": "Team plan launched" }]`. Both go in `options` of `line`, `area`, `bar`, `combo` and `scatter`.
 - `theme`, such as `ocean`, and `"mode": "dark"` go beside `type`, not in `options`.
+- For charts in the project's own colours, run `npx chartshot theme import <its globals.css>`, or call `save_theme` with the file's text as `tokens`. Use the id it returns as `theme`. With no key, add `--dry-run` and use the theme it prints. Tell the person about any colour it warns about before changing it.
 
 ## Get a URL
 
